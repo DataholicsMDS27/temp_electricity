@@ -3,8 +3,8 @@
 Ontario FSA hourly temperature pipeline (ERA5-Land via Copernicus CDS).
 
 Command line:
-    python temperature_pull.py
-    python temperature_pull.py --start 2018-01-01 --end 2026-09-01 --data-dir data --plot
+    uv run temperature_pull.py
+    uv run temperature_pull.py --start 2018-01-01 --end 2026-09-01 --data-dir data --plot
 
 From a notebook or another script:
     from temperature_pull import run_pipeline

@@ -10,8 +10,8 @@ Use as a function (script or notebook):
 
 Use from the command line:
 
-    python ieso_fsa_download.py --start-year 2023 --end-year 2026
-    python ieso_fsa_download.py -s 2024 --report-dir reports --fail-on-missing-values
+    uv run ieso_fsa_download.py --start-year 2023 --end-year 2026
+    uv run ieso_fsa_download.py -s 2024 --report-dir reports --fail-on-missing-values
 
 Validation checks (per month, before the Parquet file is saved):
   1. The raw file inside the ZIP is a .csv           -> failure raises
