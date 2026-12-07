@@ -1,6 +1,12 @@
 from pathlib import Path
-
 import pandas as pd
+
+# <project root>/src/<subfolder>/this_script.py
+#   parents[0] = <subfolder>
+#   parents[1] = src
+#   parents[2] = <project root>
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_DATA_DIR = PROJECT_ROOT / "data" / "merged"
 
 
 def read_parquet_range(
@@ -8,9 +14,7 @@ def read_parquet_range(
     start_month: int,
     end_year: int,
     end_month: int,
-    data_dir: str | Path = Path(
-        r"C:\Users\jonah\Desktop\personalProjects\temp_electricity\data\merged"
-    ),
+    data_dir: str | Path = DEFAULT_DATA_DIR,
 ) -> pd.DataFrame:
     """
     Read a range of monthly Parquet files into one DataFrame.
@@ -23,6 +27,7 @@ def read_parquet_range(
     end_month : int
     data_dir : str or Path
         Directory containing the monthly Parquet files.
+        Defaults to <project root>/data/merged.
 
     Example
     -------
