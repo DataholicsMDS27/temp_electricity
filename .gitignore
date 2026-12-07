@@ -51,6 +51,7 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
+reports/
 
 # Translations
 *.mo
@@ -222,6 +223,7 @@ __marimo__/
 *.geojson
 *.csv
 *.nc
+data/
 
 # Exception: shared prediction output
 !data/final_predictions_22-26/grid_predictions.parquet
